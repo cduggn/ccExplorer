@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.9.2](https://github.com/cduggn/ccExplorer/compare/v0.9.1...v0.9.2) (2026-12-30)
+
+
+### Bug Fixes
+
+* **deps:** upgrade Go to 1.27.5 and all modules to latest ([#422](https://github.com/cduggn/ccExplorer/issues/422)) ([07b1945](https://github.com/cduggn/ccExplorer/commit/07b194599d1d866c56967cb47ddb04351b4d1fc2))
+
 ## [0.9.1](https://github.com/cduggn/ccExplorer/compare/v0.9.0...v0.9.1) (2026-08-27)
 
 
