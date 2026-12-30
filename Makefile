@@ -12,7 +12,7 @@ $(GORELEASER):
 	go install github.com/goreleaser/goreleaser@latest
 
 $(GOLANGCI_LINT):
-	go install github.com/golangci/golangci-lint/v2/cmd/golangci-lint@v2.8.0
+	go install github.com/golangci/golangci-lint/v2/cmd/golangci-lint@v2.16.0
 
 .PHONY: setup
 setup:
